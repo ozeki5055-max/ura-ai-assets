@@ -8,9 +8,11 @@
   "https://raw.githubusercontent.com/ozeki5055-max/ura-ai-assets/main/posts/2026-11-28_prompt/ura_02.jpg",
   "https://raw.githubusercontent.com/ozeki5055-max/ura-ai-assets/main/posts/2026-11-28_prompt/ura_03.jpg",
   "https://raw.githubusercontent.com/ozeki5055-max/ura-ai-assets/main/posts/2026-11-28_prompt/ura_04.jpg",
-  "https://raw.githubusercontent.com/ozeki5055-max/ura-ai-assets/main/posts/2026-11-28_prompt/ura_05.jpg"
+  "https://raw.githubusercontent.com/ozeki5055-max/ura-ai-assets/main/posts/2026-11-28_prompt/ura_05.jpg",
+  "https://raw.githubusercontent.com/ozeki5055-max/ura-ai-assets/main/posts/2026-11-28_prompt/ura_06.jpg"
  ],
  "caption_file": "data/2026-11-28_prompt_caption.txt",
  "caption_threads_file": "data/2026-11-28_prompt_caption_threads.txt",
- "title": "AIに褒めさせるな。疑わせろ。"
+ "title": "AIの「いいですね」を、封じる。",
+ "revised": 1
 }

@@ -36,6 +36,9 @@ h2{font-size:70px;line-height:1.28;font-weight:900;margin:10px 0 34px}
 .chk:before{content:"";position:absolute;left:0;top:34px;width:48px;height:48px;border:4px solid #e2b53e}
 .src{font-size:30px;color:#aaa;line-height:1.8}
 .rule{height:6px;background:#e2b53e;width:130px;margin:34px 0}
+.pbox{background:rgba(226,181,62,.07);border:2px solid #e2b53e;padding:28px 36px;position:relative;margin-top:6px}
+.pbox .cp{position:absolute;right:0;top:-44px;background:#e2b53e;color:#000;font-size:24px;font-weight:900;letter-spacing:.12em;padding:6px 18px}
+.pbox .p{font-size:31px;line-height:1.56;font-weight:500;white-space:pre-wrap;color:#fff}
 .spacer{flex:1}
 .foot{display:flex;justify-content:space-between;font-size:27px;color:#aaa;font-weight:700}
 .foot span:last-child{color:#fff}
@@ -57,6 +60,9 @@ def slide(s, i, n):
         facts = "".join(f"<p>{br(x)}</p>" for x in s["facts"])
         note = f'<div class="note">{br(s["note"])}</div>' if s.get("note") else ""
         body = f'<div class="kicker" style="margin-top:56px">{html.escape(s.get("kicker", "FILE " + s["no"]))}</div><h2>{br(s["title"])}</h2><div class="omote"><span class="lab">表</span>{facts}{note}</div><div class="ura"><span class="lab">裏</span><div class="t">{br(s["ura"])}</div></div><div class="spacer"></div>'
+    elif t == "prompt":
+        note = f'<div class="note">{br(s["note"])}</div>' if s.get("note") else ""
+        body = f'<div class="kicker" style="margin-top:56px">{br(s["kicker"])}</div><h2>{br(s["title"])}</h2><div class="pbox"><span class="cp">{br(s.get("label","COPY"))}</span><div class="p">{html.escape(s["prompt"])}</div></div>{note}<div class="spacer"></div>'
     elif t == "check":
         items = "".join(f'<div class="chk">{br(x)}</div>' for x in s["items"])
         body = f'<div class="spacer"></div><div class="kicker">{br(s["kicker"])}</div><h2>{br(s["title"])}</h2>{items}<div class="spacer"></div>'
