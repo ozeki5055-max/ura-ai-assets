@@ -1,13 +1,13 @@
 攻める側もAI。守る側も、AI。
 
-01｜ハッカーもAIの「チーム」で動く（Microsoft解説）
-→ 使っていない鍵や権限ほど、先に消せ。
+01｜ハッカーもAIのチームで動く（Microsoft解説）
+→ 使っていない鍵や権限は先に消せ。
 
 02｜AmazonとMetaがAI買い物エージェントで協議中（報道）
-→ 争点は便利さより、広告のお金の流れかもしれない。
+→ 争点は便利さより広告のお金かも。
 
 03｜AnthropicがAPIをRustへ移行
-→ テスト合格だけで安心するな。確かめる仕組みも一緒に。
+→ テスト合格だけで安心するな。
 
-出典：Microsoft Security Blog／Anthropic Engineering／The Decoder
+出典：Microsoft／Anthropic／The Decoder
 #裏AI通信 #AIニュース
