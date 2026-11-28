@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-01",
+ "slot": "p05",
+ "status": "scheduling",
+ "publish_at": "2026-12-01T12:17:00+09:00",
+ "images": [
+  "posts/2026-12-01_p05/ura_01.jpg",
+  "posts/2026-12-01_p05/ura_02.jpg",
+  "posts/2026-12-01_p05/ura_03.jpg",
+  "posts/2026-12-01_p05/ura_04.jpg",
+  "posts/2026-12-01_p05/ura_05.jpg",
+  "posts/2026-12-01_p05/ura_06.jpg"
+ ],
+ "caption_file": "data/2026-12-01_p05_caption.txt",
+ "caption_threads_file": "data/2026-12-01_p05_caption_threads.txt",
+ "caption_tiktok_file": "data/2026-12-01_p05_caption_tiktok.txt",
+ "title": "長い文章を、半分にする。"
+}

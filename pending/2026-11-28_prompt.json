@@ -1,7 +1,7 @@
 {
  "date": "2026-11-28",
  "slot": "prompt",
- "status": "awaiting_approval",
+ "status": "published",
  "created_at": "2026-11-28T18:09:36+09:00",
  "images": [
   "https://raw.githubusercontent.com/ozeki5055-max/ura-ai-assets/main/posts/2026-11-28_prompt/ura_01.jpg",
@@ -14,5 +14,10 @@
  "caption_file": "data/2026-11-28_prompt_caption.txt",
  "caption_threads_file": "data/2026-11-28_prompt_caption_threads.txt",
  "title": "AIの「いいですね」を、封じる。",
- "revised": 1
+ "revised": 1,
+ "urls": {
+  "instagram": "https://www.instagram.com/p/DgR6QAulfX-/",
+  "threads": "https://www.threads.com/@ura.ai.news/post/DgR6PjgIY4x",
+  "tiktok": "(delivered; URL not returned)"
+ }
 }

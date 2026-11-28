@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-02",
+ "slot": "p08",
+ "status": "scheduling",
+ "publish_at": "2026-12-02T20:47:00+09:00",
+ "images": [
+  "posts/2026-12-02_p08/ura_01.jpg",
+  "posts/2026-12-02_p08/ura_02.jpg",
+  "posts/2026-12-02_p08/ura_03.jpg",
+  "posts/2026-12-02_p08/ura_04.jpg",
+  "posts/2026-12-02_p08/ura_05.jpg",
+  "posts/2026-12-02_p08/ura_06.jpg"
+ ],
+ "caption_file": "data/2026-12-02_p08_caption.txt",
+ "caption_threads_file": "data/2026-12-02_p08_caption_threads.txt",
+ "caption_tiktok_file": "data/2026-12-02_p08_caption_tiktok.txt",
+ "title": "冷蔵庫の残り物で、3日分の献立。"
+}

@@ -1,0 +1,18 @@
+{
+ "date": "2026-11-30",
+ "slot": "p04",
+ "status": "scheduling",
+ "publish_at": "2026-11-30T20:47:00+09:00",
+ "images": [
+  "posts/2026-11-30_p04/ura_01.jpg",
+  "posts/2026-11-30_p04/ura_02.jpg",
+  "posts/2026-11-30_p04/ura_03.jpg",
+  "posts/2026-11-30_p04/ura_04.jpg",
+  "posts/2026-11-30_p04/ura_05.jpg",
+  "posts/2026-11-30_p04/ura_06.jpg"
+ ],
+ "caption_file": "data/2026-11-30_p04_caption.txt",
+ "caption_threads_file": "data/2026-11-30_p04_caption_threads.txt",
+ "caption_tiktok_file": "data/2026-11-30_p04_caption_tiktok.txt",
+ "title": "角を立てずに、断る技術。"
+}

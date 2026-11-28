@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-02",
+ "slot": "p07",
+ "status": "scheduling",
+ "publish_at": "2026-12-02T12:17:00+09:00",
+ "images": [
+  "posts/2026-12-02_p07/ura_01.jpg",
+  "posts/2026-12-02_p07/ura_02.jpg",
+  "posts/2026-12-02_p07/ura_03.jpg",
+  "posts/2026-12-02_p07/ura_04.jpg",
+  "posts/2026-12-02_p07/ura_05.jpg",
+  "posts/2026-12-02_p07/ura_06.jpg"
+ ],
+ "caption_file": "data/2026-12-02_p07_caption.txt",
+ "caption_threads_file": "data/2026-12-02_p07_caption_threads.txt",
+ "caption_tiktok_file": "data/2026-12-02_p07_caption_tiktok.txt",
+ "title": "本番の前に、AIと練習しろ。"
+}

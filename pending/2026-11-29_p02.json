@@ -1,0 +1,18 @@
+{
+ "date": "2026-11-29",
+ "slot": "p02",
+ "status": "scheduling",
+ "publish_at": "2026-11-29T20:47:00+09:00",
+ "images": [
+  "posts/2026-11-29_p02/ura_01.jpg",
+  "posts/2026-11-29_p02/ura_02.jpg",
+  "posts/2026-11-29_p02/ura_03.jpg",
+  "posts/2026-11-29_p02/ura_04.jpg",
+  "posts/2026-11-29_p02/ura_05.jpg",
+  "posts/2026-11-29_p02/ura_06.jpg"
+ ],
+ "caption_file": "data/2026-11-29_p02_caption.txt",
+ "caption_threads_file": "data/2026-11-29_p02_caption_threads.txt",
+ "caption_tiktok_file": "data/2026-11-29_p02_caption_tiktok.txt",
+ "title": "AIの嘘を、あぶり出す。"
+}
