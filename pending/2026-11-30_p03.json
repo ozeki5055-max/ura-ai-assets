@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
  "slot": "p03",
- "status": "scheduling",
+ "status": "scheduled",
  "publish_at": "2026-11-30T12:17:00+09:00",
  "images": [
   "posts/2026-11-30_p03/ura_01.jpg",
@@ -14,5 +14,6 @@
  "caption_file": "data/2026-11-30_p03_caption.txt",
  "caption_threads_file": "data/2026-11-30_p03_caption_threads.txt",
  "caption_tiktok_file": "data/2026-11-30_p03_caption_tiktok.txt",
- "title": "散らかったメモを、3つに片付ける。"
+ "title": "散らかったメモを、3つに片付ける。",
+ "vidiq_post_id": "9f6545ba-3c0d-4cb0-9eae-49cee60b8c3a"
 }

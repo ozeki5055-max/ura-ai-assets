@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
  "slot": "p02",
- "status": "scheduling",
+ "status": "scheduled",
  "publish_at": "2026-11-29T20:47:00+09:00",
  "images": [
   "posts/2026-11-29_p02/ura_01.jpg",
@@ -14,5 +14,6 @@
  "caption_file": "data/2026-11-29_p02_caption.txt",
  "caption_threads_file": "data/2026-11-29_p02_caption_threads.txt",
  "caption_tiktok_file": "data/2026-11-29_p02_caption_tiktok.txt",
- "title": "AIの嘘を、あぶり出す。"
+ "title": "AIの嘘を、あぶり出す。",
+ "vidiq_post_id": "7c8035d6-26df-4ede-be21-aa0932479ab9"
 }

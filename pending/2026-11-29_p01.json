@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
  "slot": "p01",
- "status": "scheduling",
+ "status": "scheduled",
  "publish_at": "2026-11-29T12:17:00+09:00",
  "images": [
   "posts/2026-11-29_p01/ura_01.jpg",
@@ -14,5 +14,6 @@
  "caption_file": "data/2026-11-29_p01_caption.txt",
  "caption_threads_file": "data/2026-11-29_p01_caption_threads.txt",
  "caption_tiktok_file": "data/2026-11-29_p01_caption_tiktok.txt",
- "title": "答えさせる前に、質問させろ。"
+ "title": "答えさせる前に、質問させろ。",
+ "vidiq_post_id": "66be5772-ddd6-4cc6-93a4-d335503bcad2"
 }

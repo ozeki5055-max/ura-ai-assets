@@ -1,7 +1,7 @@
 {
  "date": "2026-12-02",
  "slot": "p08",
- "status": "scheduling",
+ "status": "scheduled",
  "publish_at": "2026-12-02T20:47:00+09:00",
  "images": [
   "posts/2026-12-02_p08/ura_01.jpg",
@@ -14,5 +14,6 @@
  "caption_file": "data/2026-12-02_p08_caption.txt",
  "caption_threads_file": "data/2026-12-02_p08_caption_threads.txt",
  "caption_tiktok_file": "data/2026-12-02_p08_caption_tiktok.txt",
- "title": "冷蔵庫の残り物で、3日分の献立。"
+ "title": "冷蔵庫の残り物で、3日分の献立。",
+ "vidiq_post_id": "c0ccb0e6-70ce-44d1-aeed-4cad92b0d94f"
 }

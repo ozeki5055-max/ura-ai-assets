@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "slot": "p06",
- "status": "scheduling",
+ "status": "scheduled",
  "publish_at": "2026-12-01T20:47:00+09:00",
  "images": [
   "posts/2026-12-01_p06/ura_01.jpg",
@@ -14,5 +14,6 @@
  "caption_file": "data/2026-12-01_p06_caption.txt",
  "caption_threads_file": "data/2026-12-01_p06_caption_threads.txt",
  "caption_tiktok_file": "data/2026-12-01_p06_caption_tiktok.txt",
- "title": "1行目で、指を止めさせろ。"
+ "title": "1行目で、指を止めさせろ。",
+ "vidiq_post_id": "09662a74-ffd2-498e-bc2f-4a9bc3f38705"
 }
