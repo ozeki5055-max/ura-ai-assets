@@ -1,8 +1,16 @@
 {
  "date": "2026-11-29",
  "slot": "am",
- "status": "publishing",
+ "status": "partially_published",
+ "reason": "Instagram rejected media (could not process); rescheduled for 2026-11-29T00:11:00Z via vidIQ",
  "title": "盗まれたのは、トークンだった。",
+ "commit": "863d74488bea9e684073d12cb43cefcc596e1776",
  "caption_file": "data/2026-11-29_caption.txt",
- "caption_threads_file": "data/2026-11-29_caption_threads.txt"
+ "caption_threads_file": "data/2026-11-29_caption_threads.txt",
+ "vidiq_post_id": "b72d3e85-6667-4e61-9e65-11b6285f0490",
+ "urls": {
+  "threads": "https://www.threads.com/@ura.ai.news/post/DgTZYLGlq15",
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7713362550997519623",
+  "instagram": "scheduled"
+ }
 }
