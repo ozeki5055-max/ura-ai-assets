@@ -56,7 +56,7 @@ def slide(s, i, n):
     elif t == "news":
         facts = "".join(f"<p>{br(x)}</p>" for x in s["facts"])
         note = f'<div class="note">{br(s["note"])}</div>' if s.get("note") else ""
-        body = f'<div class="kicker" style="margin-top:56px">FILE {s["no"]}</div><h2>{br(s["title"])}</h2><div class="omote"><span class="lab">表</span>{facts}{note}</div><div class="ura"><span class="lab">裏</span><div class="t">{br(s["ura"])}</div></div><div class="spacer"></div>'
+        body = f'<div class="kicker" style="margin-top:56px">{html.escape(s.get("kicker", "FILE " + s["no"]))}</div><h2>{br(s["title"])}</h2><div class="omote"><span class="lab">表</span>{facts}{note}</div><div class="ura"><span class="lab">裏</span><div class="t">{br(s["ura"])}</div></div><div class="spacer"></div>'
     elif t == "check":
         items = "".join(f'<div class="chk">{br(x)}</div>' for x in s["items"])
         body = f'<div class="spacer"></div><div class="kicker">{br(s["kicker"])}</div><h2>{br(s["title"])}</h2>{items}<div class="spacer"></div>'
