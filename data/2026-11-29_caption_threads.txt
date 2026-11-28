@@ -1,0 +1,13 @@
+盗まれたのは、トークンだった。
+
+01｜SAPの開発基盤に侵入（報道）
+→ 発行済みトークンの漏れに注意。権限は最小に。
+
+02｜ChatGPTがAndroidで通話や画面読み取り？（解析報道・未公開）
+→ 権限が増えるほど影響も大きい。
+
+03｜OpenAIがAppleに反訴（報道）
+→ AI競争は供給網にも広がる。
+
+出典：SecurityWeek／Digital Trends／TechCrunch
+#裏AI通信 #AIニュース

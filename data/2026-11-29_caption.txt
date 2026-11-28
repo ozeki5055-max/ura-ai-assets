@@ -1,0 +1,42 @@
+盗まれたのは、トークンだった。
+今週のAIニュース3本を、裏まで読む。
+
+FILE 01｜SAPの開発基盤に侵入、狙われたのは「トークン」
+SAPが、開発基盤のセキュリティ事故を調査中と認めた（11月27日報道）。
+報道によると、盗まれた社員のトークンを使い、GitHub上のソースコードが複製・改ざんされたという。
+SAPは、顧客の業務データへの不正アクセスの証拠はないと説明している。
+
+▼裏の読み
+パスワードを守っていても、発行済みのトークンが漏れれば入られるかもしれない。
+自動化された開発ほど、権限は最小にしておきたい。（攻撃の詳細は報道ベースで、全容は未確認）
+
+FILE 02｜ChatGPTがスマホを操作する日が来る？
+Android版ChatGPTアプリの解析で、通話・SMS・画面読み取りに関わる権限らしき文言が見つかったと報じられた（11月28日）。
+未公開のコードで、実際に提供されるかは分からない。OpenAIの公式発表もまだない。
+
+▼裏の読み
+AIに渡す権限が増えるほど、便利さと同時に、誤操作や乗っ取りの影響も大きくなるかもしれない。
+権限の画面は、毎回ちゃんと読もう。（第三者の解析に基づく報道）
+
+FILE 03｜OpenAIがAppleに反訴、争点は「サプライヤー」
+OpenAIがAppleを反訴したと報じられた（11月27〜28日）。
+Appleがベンダーに圧力をかけたなどと主張している。Appleは「注意をそらす試み」と反論したと報じられている。
+
+▼裏の読み
+AIの競争は、モデルだけでなく、部品や人材の取り合いにも広がっているのかもしれない。
+製品の裏には供給網がある。（双方の主張は報道ベースで、判断は出ていない）
+
+今日やること
+□ 使っていないトークン・鍵を失効させる
+□ AIに渡す権限は、必要最小限にする
+□ 「報道ベース」の話は、続報を待つ
+
+気になったFILEの番号を、コメントで教えてくれ。
+保存して、あとで見直せ。
+
+出典：
+SecurityWeek（SAP報道、11/27）https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised
+Digital Trends（11/28）https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/
+TechCrunch（11/28）https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
+
+#裏AI通信 #AIニュース #生成AI #AIセキュリティ #ChatGPT #OpenAI #Apple #SAP
