@@ -1,8 +1,7 @@
 {
  "date": "2026-12-03",
  "slot": "p10",
- "status": "scheduled",
- "publish_at": "2026-12-03T20:47:00+09:00",
+ "status": "partially_published",
  "images": [
   "posts/2026-12-03_p10/ura_01.jpg",
   "posts/2026-12-03_p10/ura_02.jpg",
@@ -15,5 +14,11 @@
  "caption_threads_file": "data/2026-12-03_p10_caption_threads.txt",
  "caption_tiktok_file": "data/2026-12-03_p10_caption_tiktok.txt",
  "title": "迷いを、AIに整理させろ。",
- "vidiq_post_id": "75000bc5-ad8a-46fd-a9f6-e46a8e4309b7"
+ "vidiq_post_id": "75000bc5-ad8a-46fd-a9f6-e46a8e4309b7",
+ "urls": {
+  "threads": "https://www.threads.com/@ura.ai.news/post/DgR9EfYoXDk",
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7713155215691730196",
+  "instagram": null
+ },
+ "instagram_error": "Instagram could not process the media (ERROR) — 2026-11-28, retry also failed"
 }

@@ -1,8 +1,7 @@
 {
  "date": "2026-12-01",
  "slot": "p05",
- "status": "scheduled",
- "publish_at": "2026-12-01T12:17:00+09:00",
+ "status": "partially_published",
  "images": [
   "posts/2026-12-01_p05/ura_01.jpg",
   "posts/2026-12-01_p05/ura_02.jpg",
@@ -15,5 +14,11 @@
  "caption_threads_file": "data/2026-12-01_p05_caption_threads.txt",
  "caption_tiktok_file": "data/2026-12-01_p05_caption_tiktok.txt",
  "title": "長い文章を、半分にする。",
- "vidiq_post_id": "baa3d9e6-0a3e-4cb3-a0d2-332b3fbe1291"
+ "vidiq_post_id": "baa3d9e6-0a3e-4cb3-a0d2-332b3fbe1291",
+ "urls": {
+  "threads": "https://www.threads.com/@ura.ai.news/post/DgR9EELlgZM",
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7713154737603890453",
+  "instagram": null
+ },
+ "instagram_error": "Instagram could not process the media (ERROR) — 2026-11-28, retry also failed"
 }

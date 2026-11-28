@@ -1,8 +1,7 @@
 {
  "date": "2026-12-02",
  "slot": "p08",
- "status": "scheduled",
- "publish_at": "2026-12-02T20:47:00+09:00",
+ "status": "partially_published",
  "images": [
   "posts/2026-12-02_p08/ura_01.jpg",
   "posts/2026-12-02_p08/ura_02.jpg",
@@ -15,5 +14,11 @@
  "caption_threads_file": "data/2026-12-02_p08_caption_threads.txt",
  "caption_tiktok_file": "data/2026-12-02_p08_caption_tiktok.txt",
  "title": "冷蔵庫の残り物で、3日分の献立。",
- "vidiq_post_id": "c0ccb0e6-70ce-44d1-aeed-4cad92b0d94f"
+ "vidiq_post_id": "c0ccb0e6-70ce-44d1-aeed-4cad92b0d94f",
+ "urls": {
+  "threads": "https://www.threads.com/@ura.ai.news/post/DgR9EgQoSVZ",
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7713154745111776532",
+  "instagram": null
+ },
+ "instagram_error": "Instagram could not process the media (ERROR) — 2026-11-28, retry also failed"
 }

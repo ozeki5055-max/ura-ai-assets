@@ -1,8 +1,7 @@
 {
  "date": "2026-11-29",
  "slot": "p02",
- "status": "scheduled",
- "publish_at": "2026-11-29T20:47:00+09:00",
+ "status": "partially_published",
  "images": [
   "posts/2026-11-29_p02/ura_01.jpg",
   "posts/2026-11-29_p02/ura_02.jpg",
@@ -15,5 +14,11 @@
  "caption_threads_file": "data/2026-11-29_p02_caption_threads.txt",
  "caption_tiktok_file": "data/2026-11-29_p02_caption_tiktok.txt",
  "title": "AIの嘘を、あぶり出す。",
- "vidiq_post_id": "7c8035d6-26df-4ede-be21-aa0932479ab9"
+ "vidiq_post_id": "7c8035d6-26df-4ede-be21-aa0932479ab9",
+ "urls": {
+  "threads": "https://www.threads.com/@ura.ai.news/post/DgR9EDXIVVQ",
+  "tiktok": "(delivered; URL not returned)",
+  "instagram": null
+ },
+ "instagram_error": "Instagram could not process the media (ERROR) — 2026-11-28, retry also failed"
 }

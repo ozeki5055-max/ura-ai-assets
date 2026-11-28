@@ -1,8 +1,7 @@
 {
  "date": "2026-12-03",
  "slot": "p09",
- "status": "scheduled",
- "publish_at": "2026-12-03T12:17:00+09:00",
+ "status": "partially_published",
  "images": [
   "posts/2026-12-03_p09/ura_01.jpg",
   "posts/2026-12-03_p09/ura_02.jpg",
@@ -15,5 +14,11 @@
  "caption_threads_file": "data/2026-12-03_p09_caption_threads.txt",
  "caption_tiktok_file": "data/2026-12-03_p09_caption_tiktok.txt",
  "title": "わかったつもりを、AIに見破らせろ。",
- "vidiq_post_id": "fe55e508-4fd8-4540-b78c-b5bd7de32bf6"
+ "vidiq_post_id": "fe55e508-4fd8-4540-b78c-b5bd7de32bf6",
+ "urls": {
+  "threads": "https://www.threads.com/@ura.ai.news/post/DgR9EjVobHu",
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7713154746122685716",
+  "instagram": null
+ },
+ "instagram_error": "Instagram could not process the media (ERROR) — 2026-11-28, retry also failed"
 }

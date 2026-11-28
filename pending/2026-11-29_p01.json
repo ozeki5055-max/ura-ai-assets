@@ -1,8 +1,7 @@
 {
  "date": "2026-11-29",
  "slot": "p01",
- "status": "scheduled",
- "publish_at": "2026-11-29T12:17:00+09:00",
+ "status": "partially_published",
  "images": [
   "posts/2026-11-29_p01/ura_01.jpg",
   "posts/2026-11-29_p01/ura_02.jpg",
@@ -15,5 +14,11 @@
  "caption_threads_file": "data/2026-11-29_p01_caption_threads.txt",
  "caption_tiktok_file": "data/2026-11-29_p01_caption_tiktok.txt",
  "title": "答えさせる前に、質問させろ。",
- "vidiq_post_id": "66be5772-ddd6-4cc6-93a4-d335503bcad2"
+ "vidiq_post_id": "66be5772-ddd6-4cc6-93a4-d335503bcad2",
+ "urls": {
+  "threads": "https://www.threads.com/@ura.ai.news/post/DgR9D1vIZx-",
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7713154725096492309",
+  "instagram": null
+ },
+ "instagram_error": "Instagram could not process the media (ERROR) — 2026-11-28, retry also failed"
 }
