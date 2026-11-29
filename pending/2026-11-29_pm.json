@@ -1,9 +1,24 @@
 {
  "date": "2026-11-29",
  "slot": "pm",
- "status": "publishing",
+ "status": "partially_published",
  "title": "今日やるのは、3つだけ。",
- "images": ["posts/2026-11-29_pm/ura_01.jpg","posts/2026-11-29_pm/ura_02.jpg","posts/2026-11-29_pm/ura_03.jpg","posts/2026-11-29_pm/ura_04.jpg","posts/2026-11-29_pm/ura_05.jpg","posts/2026-11-29_pm/ura_06.jpg"],
+ "images": [
+  "posts/2026-11-29_pm/ura_01.jpg",
+  "posts/2026-11-29_pm/ura_02.jpg",
+  "posts/2026-11-29_pm/ura_03.jpg",
+  "posts/2026-11-29_pm/ura_04.jpg",
+  "posts/2026-11-29_pm/ura_05.jpg",
+  "posts/2026-11-29_pm/ura_06.jpg"
+ ],
  "caption_file": "data/2026-11-29_pm_caption.txt",
- "caption_threads_file": "data/2026-11-29_pm_caption_threads.txt"
+ "caption_threads_file": "data/2026-11-29_pm_caption_threads.txt",
+ "commit": "ec8c68c3c53e6fc9dc835e5d68733dc3dc0bb307",
+ "reason": "Threads published; Instagram/TikTok scheduled at vidIQ pacing-suggested times (run started late, 2026-11-30 08:07 JST, too close to other posts)",
+ "vidiq_post_id": "02ae1fe8-e290-48b4-9aa3-a513dd4e17e1",
+ "urls": {
+  "threads": "https://www.threads.com/@ura.ai.news/post/DgV-V7ZlGzJ",
+  "tiktok": "scheduled 2026-11-30T09:01+09:00",
+  "instagram": "scheduled 2026-11-30T10:02+09:00"
+ }
 }
