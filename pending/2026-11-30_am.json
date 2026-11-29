@@ -1,9 +1,17 @@
 {
  "date": "2026-11-30",
  "slot": "am",
- "status": "publishing",
+ "status": "partially_published",
+ "reason": "Instagram rejected media (could not process); rescheduled for 2026-11-30T00:02:00Z via vidIQ",
  "title": "あなたのチャット、誰のものになる？",
  "note": "ユーザー指示により一次情報の裏取りなし（AIニュースまとめ経由の二次情報、全て報道ベース表記）",
+ "commit": "1eec75bd0b95b2b05cb46cd41452d81733fd3745",
  "caption_file": "data/2026-11-30_caption.txt",
- "caption_threads_file": "data/2026-11-30_caption_threads.txt"
+ "caption_threads_file": "data/2026-11-30_caption_threads.txt",
+ "vidiq_post_id": "890dbc0d-6abc-4c00-a777-9ef8924e4378",
+ "urls": {
+  "threads": "published (URL not returned by vidIQ)",
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7713731925629799700",
+  "instagram": "scheduled 2026-11-30T00:02:00Z"
+ }
 }
