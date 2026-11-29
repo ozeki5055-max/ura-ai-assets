@@ -1,0 +1,9 @@
+{
+ "date": "2026-11-29",
+ "slot": "pm",
+ "status": "publishing",
+ "title": "今日やるのは、3つだけ。",
+ "images": ["posts/2026-11-29_pm/ura_01.jpg","posts/2026-11-29_pm/ura_02.jpg","posts/2026-11-29_pm/ura_03.jpg","posts/2026-11-29_pm/ura_04.jpg","posts/2026-11-29_pm/ura_05.jpg","posts/2026-11-29_pm/ura_06.jpg"],
+ "caption_file": "data/2026-11-29_pm_caption.txt",
+ "caption_threads_file": "data/2026-11-29_pm_caption_threads.txt"
+}
