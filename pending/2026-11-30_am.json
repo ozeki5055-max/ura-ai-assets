@@ -1,0 +1,9 @@
+{
+ "date": "2026-11-30",
+ "slot": "am",
+ "status": "publishing",
+ "title": "あなたのチャット、誰のものになる？",
+ "note": "ユーザー指示により一次情報の裏取りなし（AIニュースまとめ経由の二次情報、全て報道ベース表記）",
+ "caption_file": "data/2026-11-30_caption.txt",
+ "caption_threads_file": "data/2026-11-30_caption_threads.txt"
+}
