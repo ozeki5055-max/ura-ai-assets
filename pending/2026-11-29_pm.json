@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
  "slot": "pm",
- "status": "partially_published",
+ "status": "published",
  "title": "今日やるのは、3つだけ。",
  "images": [
   "posts/2026-11-29_pm/ura_01.jpg",
@@ -14,12 +14,13 @@
  "caption_file": "data/2026-11-29_pm_caption.txt",
  "caption_threads_file": "data/2026-11-29_pm_caption_threads.txt",
  "commit": "ec8c68c3c53e6fc9dc835e5d68733dc3dc0bb307",
- "reason": "Threads published; TikTok delivered 09:01 JST; Instagram failed (could not process the media) at 10:02 JST, rescheduled via vidIQ for 2026-11-30T11:05+09:00",
+ "reason": "All 3 published. vidIQ reported Instagram failure but post was live; retry created a duplicate.",
  "vidiq_post_id": "02ae1fe8-e290-48b4-9aa3-a513dd4e17e1",
  "urls": {
   "threads": "https://www.threads.com/@ura.ai.news/post/DgV-V7ZlGzJ",
-  "tiktok": "(delivered; URL not returned)",
-  "instagram": "scheduled 2026-11-30T11:05+09:00 (vidIQ retry)"
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7713748207108476180",
+  "instagram": "https://www.instagram.com/p/DgWLbY5Fn1M/"
  },
- "instagram_error": "Instagram could not process the media (ERROR)"
+ "instagram_error": "Instagram could not process the media (ERROR)",
+ "instagram_duplicate": "https://www.instagram.com/p/DgWSoUpFmbw/ (11:05 retry; IG had actually posted at 10:02 despite error) - delete manually"
 }
