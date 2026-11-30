@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
  "slot": "pm",
- "status": "publishing",
+ "status": "published",
  "title": "送る前に、誤解を潰す。",
  "images": [
   "posts/2026-11-30_pm/ura_01.jpg",
@@ -12,5 +12,14 @@
   "posts/2026-11-30_pm/ura_06.jpg"
  ],
  "caption_file": "data/2026-11-30_pm_caption.txt",
- "caption_threads_file": "data/2026-11-30_pm_caption_threads.txt"
+ "caption_threads_file": "data/2026-11-30_pm_caption_threads.txt",
+ "commit": "415725dc6922827b66d9ea36055963af70302d6b",
+ "vidiq_post_id": "116489e7-ce79-4f45-b78a-ce31323a901e",
+ "urls": {
+  "threads": "https://www.threads.com/@ura.ai.news/post/DgXN-0NFvHD",
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7713913376606358802",
+  "instagram": "https://www.instagram.com/p/DgXN_0_keQI/"
+ },
+ "instagram_error": "vidIQ reported 'Instagram could not process the media (ERROR)', but post confirmed live via owner insights (2026-11-30T10:44:18Z). Not retried.",
+ "reason": "All 3 published."
 }
