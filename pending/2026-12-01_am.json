@@ -1,9 +1,17 @@
 {
  "date": "2026-12-01",
  "slot": "am",
- "status": "publishing",
+ "status": "partially_published",
  "title": "AIを「遅らせる」動きが始まった？",
  "note": "一次情報(Amodei寄稿/gov.uk/NVIDIA Newsroom)で確認",
  "caption_file": "data/2026-12-01_caption.txt",
- "caption_threads_file": "data/2026-12-01_caption_threads.txt"
+ "caption_threads_file": "data/2026-12-01_caption_threads.txt",
+ "reason": "Instagram: vidIQ reported 'could not process the media'. No re-post made (duplicate guard). Could not verify via insights because vidIQ credits ran out; Instagram may or may not be live - check manually.",
+ "commit": "67b5e56fcbb822ba7aae252d59d4706733ea5482",
+ "vidiq_post_id": "18d15682-3fc9-4874-944c-4792c254aabd",
+ "urls": {
+  "threads": "https://www.threads.com/@ura.ai.news/post/DgYenkYCb-v",
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7714094957216288008",
+  "instagram": "unverified (vidIQ reported failure)"
+ }
 }
