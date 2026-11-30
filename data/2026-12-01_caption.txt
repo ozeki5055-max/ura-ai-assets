@@ -1,0 +1,35 @@
+AIを「遅らせる」動きが始まった？
+昨日のAIニュース3本を、裏まで読む。
+
+FILE 01｜Anthropicが次モデルの学習開始を遅らせる
+CEOのダリオ・アモデイ氏の寄稿（Part 2）によると、次モデルの事前学習を11月から1月へ、最低6週間延期したという。新モデルの一般公開は悪用対策が整うまで一時停止したとも記載。新モデルをAI開発に使うのを14日控える試行も始めたと説明している。
+
+▼裏の読み
+競争の中で自分からブレーキを踏むと宣言した形。ただし自社CEOの文章なので、第三者の検証はこれから。新機能の提供が遅れる可能性にも注意したい。
+
+FILE 02｜英首相「人間が制御し続けろ」
+英政府は11/30、AI閣僚委員会の新設と4つの安全原則を発表。労働年金省(DWP)への攻撃について「AIツールが関与した可能性」に触れつつ、調査中としている。原則は国際合意を呼びかける段階で、法的拘束力はまだない。
+
+▼裏の読み
+「AIが原因」はまだ仮説の段階かもしれない。断定的な速報ほど、続報を待つのが安全。（英政府の公式発表ベース）
+
+FILE 03｜NVIDIA、GPUの「居場所確認」を義務化へ
+NVIDIAは11/30、輸出管理の遵守体制を強化すると発表。米国外のネオクラウド事業者に、GPUの所在確認ツール(Fleet Intelligence)の利用を求めるとした。同ツールは既に10万基超のデータセンター用GPUが対象。
+
+▼裏の読み
+チップの行き先が見える化される流れかもしれない。AI計算資源の貸し借りにも影響しうるが、実施時期は未公表。（NVIDIA公式発表ベース）
+
+今日やること
+□「AI原因」の速報は、続報まで断定しない
+□ 使うAIサービスの更新情報をチェック
+□ 公式発表と報道の違いを見分ける
+
+気になったFILEの番号を、コメントで教えてくれ。
+保存して、あとで見直せ。
+
+出典（日本語で要約）：
+Dario Amodei「We Must Pace the Frontier, Part 2」https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+英政府 首相声明 https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai
+NVIDIA Newsroom https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs
+
+#裏AI通信 #AIニュース #生成AI #AI規制 #Anthropic #NVIDIA #AI安全 #サイバーセキュリティ
