@@ -1,10 +1,17 @@
 {
  "date": "2026-12-01",
  "slot": "pm",
- "status": "publishing",
+ "status": "published",
  "title": "Museの初期設定、この3つだけ。",
  "note": "ユーザー(Oh)が12/1に指示して作成した夜枠コンテンツ。未公開。夜のルーティンはこれを公開すること(新規テーマを作らない)。設定名・公式ヘルプの記載はユーザー申告で、Claudeは未検証(ヘルプ本文を取得できず)。",
  "caption_file": "data/2026-12-01_pm_caption.txt",
  "caption_threads_file": "data/2026-12-01_pm_caption_threads.txt",
- "images_dir": "posts/2026-12-01_pm"
+ "images_dir": "posts/2026-12-01_pm",
+ "vidiq_post_id": "e6751ef8-c970-4554-a33a-8ba01ec0dee2",
+ "urls": {
+  "instagram": "https://www.instagram.com/p/DgZyqSmEaK5/",
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7714284176605728018",
+  "threads": "https://www.threads.com/@ura.ai.news/post/DgZypzckfsH"
+ },
+ "publish_note": "vidIQ reported Instagram failed (\"could not process the media\") but the carousel was confirmed live via insights (1 post, caption match). No retry."
 }
