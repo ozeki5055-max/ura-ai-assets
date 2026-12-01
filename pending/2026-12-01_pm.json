@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "slot": "pm",
- "status": "ready",
+ "status": "publishing",
  "title": "Museの初期設定、この3つだけ。",
  "note": "ユーザー(Oh)が12/1に指示して作成した夜枠コンテンツ。未公開。夜のルーティンはこれを公開すること(新規テーマを作らない)。設定名・公式ヘルプの記載はユーザー申告で、Claudeは未検証(ヘルプ本文を取得できず)。",
  "caption_file": "data/2026-12-01_pm_caption.txt",
