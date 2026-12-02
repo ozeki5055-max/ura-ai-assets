@@ -1,9 +1,16 @@
 {
  "date": "2026-12-02",
  "slot": "am",
- "status": "publishing",
+ "status": "published",
  "title": "AIに任せる範囲、どこまで広げる？",
- "note": "一次情報(OpenAI公式2本/AWS News Blog)で確認",
+ "note": "vidIQ reported Instagram 'could not process the media' but insights confirmed the post is live (caption match). No re-post made.",
  "caption_file": "data/2026-12-02_caption.txt",
- "caption_threads_file": "data/2026-12-02_caption_threads.txt"
+ "caption_threads_file": "data/2026-12-02_caption_threads.txt",
+ "commit": "26427ecefa5b61932c7efac8bf8ff688337ef8e5",
+ "vidiq_post_id": "d71065c7-e90a-4a3b-94d6-aafcd6a9cf65",
+ "urls": {
+  "instagram": "https://www.instagram.com/p/DgbWip9Fusf/",
+  "threads": "https://www.threads.com/@ura.ai.news/post/DgbWhy9iSx0",
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7714509092135521557"
+ }
 }
