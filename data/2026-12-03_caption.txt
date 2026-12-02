@@ -1,0 +1,36 @@
+AIとの会話、誰の手に渡る？
+昨日のAIニュース3本を、裏まで読む。
+
+FILE 01｜破産したAI企業、チャット履歴を売却へ
+米ノースカロライナ州の司法長官ら42州が11/30、Character.AIの事業と利用者データの売却に異議を提出したと発表。対象は2,100万超の米国アカウントのチャット履歴で、うち210万超は子どもの登録だという。買い手は設立直後の会社で、価格は報道によると1,000万ドル。
+
+▼裏の読み
+破産や売却で、これまでのプライバシーポリシーの約束がそのまま守られるとは限らない。州側はそこを問題視しているようだ。（州司法長官の発表＋報道ベース）
+
+FILE 02｜Google、検索履歴のAI学習だけ拒否可能に
+Googleは11/30、検索履歴を残したまま、今後の活動を生成AIの学習に使わせない設定を用意すると発表。Search・Maps・Shoppingが対象で、世界展開は今後数か月かけて進めるという。
+
+▼裏の読み
+止められるのは今後の活動だけ。過去分の扱いは公式ブログに書かれていない。設定が出たら早めに確認したい。（Google公式ブログベース）
+
+FILE 03｜Amazon初の公開重みモデル「Ergo」
+Amazonは12/1、1.1兆パラメータのモデルErgoを発表。重みは独自ライセンスで無料公開、Bedrockでは入力100万トークン$1・出力$3。Bedrockでは学習に使わず保持もしない、と説明している。
+
+▼裏の読み
+自前で動かすなら、安全管理や利用規約の順守は自分の責任。「安い・速い」は自社比較の数字かもしれない。（Amazon公式発表ベース）
+
+今日やること
+□ AIサービスの学習利用設定を見直す
+□ 長い相談ログは、残す前に中身を確認
+□ 「安い・速い」は何との比較かを見る
+
+気になったFILEの番号を、コメントで教えてくれ。
+保存して、あとで見直せ。
+
+出典（日本語で要約）：
+NC州司法長官 発表 https://ncdoj.gov/attorney-general-jeff-jackson-takes-action-to-protect-kids-data-in-character-ai-bankruptcy/
+Google公式ブログ https://blog.google/products-and-platforms/products/search/search-services-history-controls/
+Amazon Ergo発表 https://www.aboutamazon.com/amazon-ergo
+TechCrunch（売却価格の報道） https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/
+
+#裏AI通信 #AIニュース #生成AI #CharacterAI #Google #Amazon #プライバシー #AIと個人情報
