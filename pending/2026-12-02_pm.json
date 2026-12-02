@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-02",
+ "slot": "pm",
+ "status": "publishing",
+ "title": "難しい文章を、中学生の言葉に。",
+ "images_dir": "posts/2026-12-02_pm",
+ "caption_file": "data/2026-12-02_pm_caption.txt",
+ "caption_threads_file": "data/2026-12-02_pm_caption_threads.txt"
+}
