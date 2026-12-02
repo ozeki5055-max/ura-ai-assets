@@ -1,9 +1,16 @@
 {
  "date": "2026-12-02",
  "slot": "pm",
- "status": "publishing",
+ "status": "published",
  "title": "難しい文章を、中学生の言葉に。",
  "images_dir": "posts/2026-12-02_pm",
  "caption_file": "data/2026-12-02_pm_caption.txt",
- "caption_threads_file": "data/2026-12-02_pm_caption_threads.txt"
+ "caption_threads_file": "data/2026-12-02_pm_caption_threads.txt",
+ "vidiq_post_id": "2dc42aed-d972-4d8b-b8aa-0404209cdcaf",
+ "urls": {
+  "instagram": "https://www.instagram.com/p/DgcXmMclvHo/",
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7714655581134523669",
+  "threads": "https://www.threads.com/@ura.ai.news/post/DgcXk_qG08Q"
+ },
+ "publish_note": "vidIQ reported Instagram failed (\"could not process the media\") but insights confirmed the carousel is live (1 post, caption match). No re-post made."
 }
