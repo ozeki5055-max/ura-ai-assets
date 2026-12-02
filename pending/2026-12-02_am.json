@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-02",
+ "slot": "am",
+ "status": "publishing",
+ "title": "AIに任せる範囲、どこまで広げる？",
+ "note": "一次情報(OpenAI公式2本/AWS News Blog)で確認",
+ "caption_file": "data/2026-12-02_caption.txt",
+ "caption_threads_file": "data/2026-12-02_caption_threads.txt"
+}

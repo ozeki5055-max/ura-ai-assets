@@ -1,0 +1,35 @@
+AIに任せる範囲、どこまで広げる？
+昨日のAIニュース3本を、裏まで読む。
+
+FILE 01｜OpenAIとAWS、サイバー防御で提携拡大
+OpenAIは12/1、AWSとの提携拡大を発表。対象となるAWS顧客に最大2,500万ドル分のクレジットを提供し、1社あたり5万ドル分、期限は2027年3月31日としている。両社の技術者が顧客のAWS環境に入る共同支援プログラムも用意するという。
+
+▼裏の読み
+クレジットには期限があり、対象も一部の業種。技術者が環境に入る範囲や権限は、契約前に確認したいところかもしれない。（OpenAI公式発表ベース）
+
+FILE 02｜OpenAI「人間が制御し続けるべき」
+アルトマン氏らが11/30に方針を公開。超知能の性能に段階的な上限を設け、基準を超える前に安全策の実証を求める案を示した。9月に最上位モデルの学習を一時停止したとも説明している。
+
+▼裏の読み
+あくまで提案の段階で、拘束力はまだない。自社発信の文章なので第三者の検証は未確認。各社が同じ基準に乗るかは、続報に注意。
+
+FILE 03｜AWS、AIエージェントがアカウント作成する仕組み
+AWSは11/30、開発者向けの新機能群を発表。AIエージェントがアカウント登録を始め、ブラウザでの登録後に短期の認証情報がエージェントへ戻る方式を紹介した。プロジェクトの利用上限は月20ドルから設定できるという。
+
+▼裏の読み
+AIに任せるほど、上限額と権限の設定が重要になるかもしれない。便利さの代わりに、確認の手間は残る。（AWS公式ブログ＝自社説明ベース）
+
+今日やること
+□ AIに渡す権限は、最小限から始める
+□ クレジットの期限と対象範囲を確認する
+□ 利用上限(金額)を先に設定しておく
+
+気になったFILEの番号を、コメントで教えてくれ。
+保存して、あとで見直せ。
+
+出典（日本語で要約）：
+OpenAI「OpenAI and AWS expand partnership at re:Invent」https://openai.com/index/openai-aws-reinvent-2026/
+OpenAI「People must remain in control of the future」https://openai.com/index/people-must-remain-in-control-of-the-future/
+AWS News Blog「AWS builds new paths from idea to app for developers」https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/
+
+#裏AI通信 #AIニュース #生成AI #OpenAI #AWS #AIエージェント #AI安全 #クラウド
