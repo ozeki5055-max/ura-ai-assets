@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-03",
+ "slot": "pm",
+ "status": "publishing",
+ "title": "大掃除を、30分ずつに刻め。",
+ "images_dir": "posts/2026-12-03_pm",
+ "caption_file": "data/2026-12-03_pm_caption.txt",
+ "caption_threads_file": "data/2026-12-03_pm_caption_threads.txt",
+ "destinations": ["tiktok"]
+}
