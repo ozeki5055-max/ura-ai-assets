@@ -1,12 +1,16 @@
 {
  "date": "2026-12-04",
  "slot": "pm",
- "status": "publishing",
+ "status": "published",
  "title": "今年の反省を、来年の3つに。",
  "images_dir": "posts/2026-12-04_pm",
  "caption_file": "data/2026-12-04_pm_caption.txt",
  "caption_threads_file": "data/2026-12-04_pm_caption_threads.txt",
  "destinations": [
   "tiktok"
- ]
+ ],
+ "vidiq_post_id": "df5a8f23-c413-4331-bcd8-3e95b502c8eb",
+ "urls": {
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7715397593093655828"
+ }
 }
