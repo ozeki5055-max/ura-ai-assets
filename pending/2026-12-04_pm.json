@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-04",
+ "slot": "pm",
+ "status": "publishing",
+ "title": "今年の反省を、来年の3つに。",
+ "images_dir": "posts/2026-12-04_pm",
+ "caption_file": "data/2026-12-04_pm_caption.txt",
+ "caption_threads_file": "data/2026-12-04_pm_caption_threads.txt",
+ "destinations": [
+  "tiktok"
+ ]
+}
