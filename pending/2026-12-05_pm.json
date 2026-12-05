@@ -1,12 +1,16 @@
 {
  "date": "2026-12-05",
  "slot": "pm",
- "status": "publishing",
+ "status": "published",
  "title": "年末のお礼を、3つの温度で。",
  "images_dir": "posts/2026-12-05_pm",
  "caption_file": "data/2026-12-05_pm_caption.txt",
  "caption_threads_file": "data/2026-12-05_pm_caption_threads.txt",
  "destinations": [
   "tiktok"
- ]
+ ],
+ "vidiq_post_id": "d8e2af01-5961-4438-9428-68544fa6e171",
+ "urls": {
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7715768677970218292"
+ }
 }
