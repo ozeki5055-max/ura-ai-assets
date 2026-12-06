@@ -1,12 +1,16 @@
 {
  "date": "2026-12-06",
  "slot": "pm",
- "status": "publishing",
+ "status": "published",
  "title": "自分だけの作業を、手順書に。",
  "images_dir": "posts/2026-12-06_pm",
  "caption_file": "data/2026-12-06_pm_caption.txt",
  "caption_threads_file": "data/2026-12-06_pm_caption_threads.txt",
  "destinations": [
   "tiktok"
- ]
+ ],
+ "vidiq_post_id": "223a782a-fddb-44ba-b337-dbc48be5a8cd",
+ "urls": {
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7716139826239622452"
+ }
 }
