@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-07",
+ "slot": "pm",
+ "status": "publishing",
+ "title": "贈り物の候補を、AIと絞る。",
+ "images_dir": "posts/2026-12-07_pm",
+ "caption_file": "data/2026-12-07_pm_caption.txt",
+ "caption_threads_file": "data/2026-12-07_pm_caption_threads.txt",
+ "destinations": [
+  "tiktok"
+ ]
+}
