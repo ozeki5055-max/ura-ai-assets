@@ -1,12 +1,16 @@
 {
  "date": "2026-12-07",
  "slot": "pm",
- "status": "publishing",
+ "status": "published",
  "title": "贈り物の候補を、AIと絞る。",
  "images_dir": "posts/2026-12-07_pm",
  "caption_file": "data/2026-12-07_pm_caption.txt",
  "caption_threads_file": "data/2026-12-07_pm_caption_threads.txt",
  "destinations": [
   "tiktok"
- ]
+ ],
+ "vidiq_post_id": "a7fc6d00-584a-4ea4-9e0b-5afdc74798bd",
+ "urls": {
+  "tiktok": "https://www.tiktok.com/@ura.ai.news/photo/7716510991718075669"
+ }
 }
